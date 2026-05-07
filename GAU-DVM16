@@ -1,0 +1,253 @@
+{
+  "site": {
+    "title": "DVM 16th Batch | GAU Veterinary",
+    "description": "Gazipur Agricultural University - Faculty of Veterinary Medicine",
+    "batch": "DVM 16th",
+    "year": "2025-2026",
+    "university": "Gazipur Agricultural University",
+    "location": "Gazipur, Bangladesh"
+  },
+  "countdown": {
+    "targetDate": "2026-06-28T10:00:00",
+    "eventName": "🎓 Orientation Day 2026",
+    "eventDate": "📅 ২৮ জুন, ২০२६ · GAU, Gazipur"
+  },
+  "notices": [
+    {
+      "icon": "🎓",
+      "title": "Orientation Programme অনুষ্ঠিত হবে — २८ জুন २०२६",
+      "date": "📅 সকাল १०টা · GAU Veterinary Faculty Hall · Gazipur",
+      "chip": "NEW"
+    },
+    {
+      "icon": "📚",
+      "title": "१ম সেমিস্টার ক্লাস শুরু হবে",
+      "date": "📅 Orientation-এর পরের সপ্তাহ থেকে · রুটিন অনুযায়ী",
+      "chip": "IMPORTANT"
+    },
+    {
+      "icon": "🏥",
+      "title": "Anatomy Lab Registration করতে হবে",
+      "date": "📅 ক্লাস শুরুর १ সপ্তাহের মধ্যে · অ্যাকাডেমিক অফিসে",
+      "chip": "INFO"
+    },
+    {
+      "icon": "🐾",
+      "title": "Veterinary Club-এ যোগ দেওয়ার সুযোগ",
+      "date": "📅 Orientation দিন থেকে আবেদন শুরু",
+      "chip": "NEW"
+    }
+  ],
+  "routine": [
+    {
+      "day": "🐄 রবিবার",
+      "classes": [
+        {
+          "time": "८:०० – ९:००",
+          "subject": "Animal Anatomy-I",
+          "room": "📍 Room 101"
+        },
+        {
+          "time": "१०:०० – ११:००",
+          "subject": "Veterinary Physiology",
+          "room": "📍 Room 203"
+        },
+        {
+          "time": "११:०० – १२:००",
+          "subject": "Biochemistry",
+          "room": "📍 Lab-A"
+        }
+      ]
+    },
+    {
+      "day": "🐕 সোমবার",
+      "classes": [
+        {
+          "time": "८:००  – ९:००",
+          "subject": "Histology & Embryology",
+          "room": "📍 Room 102"
+        },
+        {
+          "time": "९:०० – १०:००",
+          "subject": "Animal Anatomy Lab",
+          "room": "📍 Anatomy Lab"
+        },
+        {
+          "time": "११:००  – १२:००",
+          "subject": "Microbiology-I",
+          "room": "📍 Room 201"
+        }
+      ]
+    },
+    {
+      "day": "🐈 মঙ্গলবার",
+      "classes": [
+        {
+          "time": "८:०० – ९:००",
+          "subject": "Animal Nutrition",
+          "room": "📍 Room 105"
+        },
+        {
+          "time": "१०:०० – ११:००",
+          "subject": "Biochemistry Lab",
+          "room": "📍 Biochem Lab"
+        }
+      ]
+    },
+    {
+      "day": "🐎 বুধবার",
+      "classes": [
+        {
+          "time": "८:०० – ९:००",
+          "subject": "Veterinary Physiology",
+          "room": "📍 Room 203"
+        },
+        {
+          "time": "९:०० – १०:००",
+          "subject": "Animal Anatomy-I",
+          "room": "📍 Room 101"
+        },
+        {
+          "time": "११:०० – १२:००",
+          "subject": "Histology Lab",
+          "room": "📍 Histo Lab"
+        }
+      ]
+    },
+    {
+      "day": "🦜 বৃহস্পতিবার",
+      "classes": [
+        {
+          "time": "८:०० – ९:००",
+          "subject": "Microbiology-I",
+          "room": "📍 Room 201"
+        },
+        {
+          "time": "१०:०० – १२:००",
+          "subject": "Practical Class",
+          "room": "📍 Vet. Farm"
+        }
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "মোঃ রাফি",
+      "roll": "2025000१",
+      "emoji": "🐄",
+      "role": "CR"
+    },
+    {
+      "name": "তাহমিনা",
+      "roll": "२०२५००००२",
+      "emoji": "🐕",
+      "role": "ACR"
+    },
+    {
+      "name": "সাকিব",
+      "roll": "२०२५००००३",
+      "emoji": "🐈",
+      "role": ""
+    },
+    {
+      "name": "নাফিসা",
+      "roll": "२०२५००००४",
+      "emoji": "🐎",
+      "role": ""
+    },
+    {
+      "name": "তানভীর",
+      "roll": "२०२५००००५",
+      "emoji": "🦜",
+      "role": ""
+    },
+    {
+      "name": "সুমাইয়া",
+      "roll": "२०२५००००६",
+      "emoji": "🐇",
+      "role": ""
+    },
+    {
+      "name": "রাহাত",
+      "roll": "२०२५००००७",
+      "emoji": "🐑",
+      "role": ""
+    },
+    {
+      "name": "মাহফুজা",
+      "roll": "२०२५००००८",
+      "emoji": "🦆",
+      "role": ""
+    },
+    {
+      "name": "আরিফ",
+      "roll": "२०२५००००९",
+      "emoji": "🐖",
+      "role": ""
+    },
+    {
+      "name": "শান্তা",
+      "roll": "२०२५००००१०",
+      "emoji": "🐓",
+      "role": ""
+    }
+  ],
+  "gallery": [
+    {
+      "emoji": "🐄",
+      "label": "Cattle Farm Visit",
+      "gradient": "linear-gradient(135deg,#0a3d1f,#1a6b42)"
+    },
+    {
+      "emoji": "🐕",
+      "label": "Dog Handling",
+      "gradient": "linear-gradient(135deg,#1d3d6e,#2d6ea8)"
+    },
+    {
+      "emoji": "🐎",
+      "label": "Equine Lab",
+      "gradient": "linear-gradient(135deg,#6b3210,#b85c2a)"
+    },
+    {
+      "emoji": "🦜",
+      "label": "Poultry Science",
+      "gradient": "linear-gradient(135deg,#1a4a3a,#2d7a5f)"
+    },
+    {
+      "emoji": "🐈",
+      "label": "Feline Medicine",
+      "gradient": "linear-gradient(135deg,#4a1a4a,#7a2d7a)"
+    },
+    {
+      "emoji": "🎓",
+      "label": "Orientation Day",
+      "gradient": "linear-gradient(135deg,#4a3a10,#8a6a20)"
+    }
+  ],
+  "social": [
+    {
+      "icon": "💬",
+      "name": "Messenger Group",
+      "tag": "Join Now →",
+      "url": "https://m.me/j/AbZhcaa-JAXCCTnL/?send_source=gc%3Acopy_invite_link_c"
+    },
+    {
+      "icon": "📘",
+      "name": "Facebook Group",
+      "tag": "আসছে শীঘ্রই",
+      "url": "#"
+    },
+    {
+      "icon": "✈️",
+      "name": "Telegram Channel",
+      "tag": "আসছে শীঘ্রই",
+      "url": "#"
+    },
+    {
+      "icon": "📸",
+      "name": "Instagram",
+      "tag": "আসছে শীঘ্রই",
+      "url": "#"
+    }
+  ]
+}
